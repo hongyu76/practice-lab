@@ -2,15 +2,13 @@
 small projects &amp; practices
 
 
-
 <details>
 <summary> Table of Contents</summary>
 
-- [PracticeLab](#practicelab)
+- [practice-lab](#practice-lab)
   - [Practices](#practices)
   - [Projects](#projects)
   - [Languages](#languages)
-
 
 </details>
 
@@ -29,4 +27,3 @@ To be continue
 |---|
 | Python |
 | HTML |
-
